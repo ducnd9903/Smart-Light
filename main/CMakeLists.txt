@@ -1,0 +1,18 @@
+idf_component_register(
+    SRCS
+        "smart-light.c"
+        "web_ui.c"
+    INCLUDE_DIRS
+        "."
+    EMBED_TXTFILES
+        "web_ui.html"
+    REQUIRES
+        nvs_flash
+        esp_wifi
+        esp_netif
+        esp_event
+        esp_http_server
+        driver
+        mdns
+        esp_driver_ledc
+)
